@@ -1,0 +1,14 @@
+{
+  "name": "account-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "@fastify/multipart": "^9.0.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^5.0.0",
+    "mysql2": "^3.11.0"
+  }
+}
